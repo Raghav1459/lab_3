@@ -7,3 +7,4 @@ new line
 this is new line
 this is new line2
 hi
+hi this is new line
